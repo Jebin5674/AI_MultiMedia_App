@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+backend/temp_storage/*
+backend/chroma_db/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Docker
+.data/
+
+# Backend
+backend/__pycache__/
+backend/venv/
+backend/chroma_db/
+backend/temp_storage/*
+.pytest_cache/
+.coverage
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# System
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+groq
+moviepy
+python-dotenv
+pydantic-settings
+pytest
+pytest-cov
+httpx
+
+pymupdf
+sentence-transformers
+chromadb
+langchain-text-splitters

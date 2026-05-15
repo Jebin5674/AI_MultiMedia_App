@@ -1,0 +1,19 @@
+services:
+  backend:
+    build: ./backend
+    container_name: multimedia-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - backend/.env
+    volumes:
+      - ./backend/chroma_db:/app/chroma_db
+      - ./backend/temp_storage:/app/temp_storage
+
+  frontend:
+    build: ./frontend
+    container_name: multimedia-frontend
+    ports:
+      - "5173:5173"  # Changed from 80:80 to 5173:5173
+    depends_on:
+      - backend
